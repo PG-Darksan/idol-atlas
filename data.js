@@ -811,7 +811,7 @@ window.IDOL_ATLAS_DATA = (function () {
       concept: "Sexy Zoneの歴史を継ぎ、前代未聞の公開新メンバーオーディションで進化したグループ",
       summary: "2024年4月に改名し、Netflix配信『timelesz project（タイプロ）』で社会現象に。2025年2月の新体制発足から東京ドーム公演まで一気に駆け抜けた",
       story:
-        "2011年にSexy Zoneとしてデビューし、2024年4月に「timelesz」へ改名。新メンバー募集オーディション『timelesz project』を自ら審査員として実施し、2025年2月に新体制を始動（2026年秋以降の体制変更を経て現在7人体制）。日本の男性アイドル史における歴史的挑戦として記録されている。",
+        "2011年にSexy Zoneとしてデビューし、2024年4月に「timelesz」へ改名。新メンバー募集オーディション『timelesz project』を自ら審査員として実施し、2025年2月に新体制を始動（2026年10月から7人体制）。日本の男性アイドル史における歴史的挑戦として記録されている。",
       signatures: ["Run", "Sexy Zone", "Anthem", "Rock this Party"],
       milestones: ["2011年 Sexy ZoneとしてCDデビュー", "2024年4月 timeleszへ改名", "2025年2月 タイプロ最終審査・新体制始動＆ドーム公演"],
       styleProfile: { performance: 4, liveEnergy: 5, vocal: 4, viralSns: 5, variety: 5 },
