@@ -977,11 +977,11 @@
     }
 
     function getRank(s) {
-      if (s === 10) return { title: "伝説のアイドル史マスター", comment: "昭和から2026年の最新シーンまで完全網羅！圧巻の満点です。" };
-      if (s >= 8) return { title: "アリーナ最前エキスパート", comment: "国内王道からライブ現場・K-POPまで幅広く精通しています。" };
-      if (s >= 6) return { title: "全国ツアー遠征クラス", comment: "主要グループと歴史の要点をしっかり押さえています。" };
-      if (s >= 4) return { title: "箱推しファン見習い", comment: "図鑑や系譜マップを巡ると、さらに推し活の世界が広がります。" };
-      return { title: "アイドル沼の入り口", comment: "これから新しい推しグループに出会う絶好のタイミングです！" };
+      if (s === 10) return { title: "伝説のアイドル史マスター", comment: "昭和から2026年の最新シーンまで完全網羅の満点" };
+      if (s >= 8) return { title: "アリーナ最前エキスパート", comment: "国内王道からライブ現場・K-POPまで幅広く精通" };
+      if (s >= 6) return { title: "全国ツアー遠征クラス", comment: "主要グループと歴史の要点を把握" };
+      if (s >= 4) return { title: "箱推しファン見習い", comment: "図鑑や系譜マップで知識を広げよう" };
+      return { title: "アイドル沼の入り口", comment: "これから推しグループに出会える段階" };
     }
 
     function renderResult() {
