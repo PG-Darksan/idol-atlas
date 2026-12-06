@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>アイドルグループ完全図鑑 — IDOL GROUP ATLAS（1970年代〜2026年）</title>
+  <meta
+    name="description"
+    content="1970年代の昭和アイドルから平成の国民的グループ、ハロプロ・AKB・坂道シリーズ、ライブアイドル・KAWAII LAB.、日本ボーイズ、K-POP＆日韓グローバルまで全45組を網羅。歴史年表・7大系譜マップ・推しグループ診断・2組比較ラボ・推し活辞典・アイドル検定を搭載したWebアーカイブ。"
+  />
+  <meta name="theme-color" content="#c82850" />
+  <link rel="canonical" href="https://pg-darksan.github.io/idol-atlas/" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:title" content="アイドルグループ完全図鑑 — IDOL GROUP ATLAS" />
+  <meta
+    property="og:description"
+    content="昭和〜2026年の国内外アイドルグループ全45組・歴史年表・7大系譜・適正診断・2組比較・用語辞典・検定クイズを1つにまとめたWebアーカイブ。"
+  />
+  <meta property="og:url" content="https://pg-darksan.github.io/idol-atlas/" />
+  <meta property="og:image" content="https://pg-darksan.github.io/idol-atlas/assets/hero-arena.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Sans+JP:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&family=Shippori+Mincho:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./styles.css?v=1" />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "アイドルグループ完全図鑑 — IDOL GROUP ATLAS",
+      "url": "https://pg-darksan.github.io/idol-atlas/",
+      "inLanguage": "ja",
+      "description": "1970年代から2026年までの国内外主要アイドルグループ45組・歴史年表・7大系譜・適正診断・用語辞典・アイドル検定を収録した非公式文化アーカイブ。"
+    }
+  </script>
+</head>
+<body>
+  <!-- ======================================================================
+       Site Header
+       ====================================================================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brand-home-link" aria-label="アイドルグループ完全図鑑 トップへ">
+        <span class="brand-seal" aria-hidden="true">星</span>
+        <span class="brand-text">
+          <span class="brand-title">アイドルグループ完全図鑑</span>
+          <span class="brand-sub">IDOL GROUP ATLAS</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="メインナビゲーション">
+        <a href="#history" class="nav-link" id="nav-history-link">歴史年表</a>
+        <a href="#groups" class="nav-link" id="nav-groups-link">グループ名鑑</a>
+        <a href="#lineages" class="nav-link" id="nav-lineages-link">7大系譜</a>
+        <a href="#idol-lab" class="nav-link" id="nav-lab-link">診断・比較・辞典</a>
+        <a href="#quiz" class="nav-link" id="nav-quiz-link">アイドル検定</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="#visitor-counter-section"
+          class="header-counter"
+          id="header-visitor-counter"
+          title="来客数カウンターの詳細を見る"
+        >
+          <span class="vc-dot" id="header-vc-dot" aria-hidden="true"></span>
+          <span class="header-counter-label">来客</span>
+          <span class="header-counter-num tabular" id="header-visitor-count">---</span>
+        </a>
+
+        <a
+          href="https://hisator-notebook.com/"
+          target="_blank"
+          rel="sponsored noopener noreferrer"
+          class="header-pr-pill"
+          id="header-hisator-pr"
+          title="PR広告：HisatorNotebook 公式サイトへ"
+        >
+          <picture>
+            <source srcset="./assets/hisator-logo.webp" type="image/webp" />
+            <img
+              src="./assets/hisator-logo.png"
+              alt=""
+              width="22"
+              height="22"
+              class="header-pr-logo"
+              decoding="async"
+            />
+          </picture>
+          <span class="header-pr-name">HisatorNotebook</span>
+          <span class="pr-mini-badge">PR</span>
+        </a>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle-btn"
+          aria-label="ライト／ダークテーマを切替"
+          title="ライト／ダーク表示を切替"
+        >
+          <svg id="theme-icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg id="theme-icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="メニューを開く"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <nav class="mobile-nav-list" aria-label="モバイルナビゲーション">
+        <a href="#history">アイドル史年表（1970s〜2026）</a>
+        <a href="#groups">アイドルグループ名鑑（全45組）</a>
+        <a href="#lineages">7大系譜・事務所エコシステム</a>
+        <a href="#idol-lab">推しグループ診断・比較ラボ・用語辞典</a>
+        <a href="#quiz">アイドル検定クイズ</a>
+        <a href="#visitor-counter-section">来客数カウンター</a>
+        <a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">HisatorNotebook 公式サイト（PR）↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====================================================================
+         Hero Section
+         ==================================================================== -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-bg-layer" aria-hidden="true">
+        <picture>
+          <source srcset="./assets/hero-arena.webp" type="image/webp" />
+          <img
+            src="./assets/hero-arena.jpg"
+            alt=""
+            class="hero-bg-img"
+            fetchpriority="high"
+          />
+        </picture>
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div>
+          <span class="hero-kicker">POP &amp; IDOL CULTURAL ENCYCLOPEDIA · 1973–2026</span>
+          <h1 class="hero-title" id="hero-heading">
+            半世紀の輝きを一望する、<br />アイドルグループ完全図鑑。
+          </h1>
+          <p class="hero-lead">
+            昭和のテレビ歌謡から、専用劇場とライブ現場の熱狂、坂道・日本ボーイズの隆盛、K-POPの地球規模ヒット、そして令和の「NEW KAWAII」＆次世代グローバルグループまで。国内外の主要45グループの歴史・系譜・音楽性・推し活文化を体系的にまとめました。
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#groups" class="btn btn-primary" id="hero-cta-catalog">全45組の名鑑を探索する</a>
+            <a href="#idol-lab" class="btn btn-secondary" id="hero-cta-finder">推しグループ適正診断へ</a>
+          </div>
+
+          <div class="hero-stats-strip">
+            <div class="hero-stat-item">
+              <span class="hero-stat-val tabular">7<small>時代</small></span>
+              <span class="hero-stat-label">1970年代〜2026年史</span>
+            </div>
+            <div class="hero-stat-item">
+              <span class="hero-stat-val tabular">45<small>組</small></span>
+              <span class="hero-stat-label">国内外の代表グループ</span>
+            </div>
+            <div class="hero-stat-item">
+              <span class="hero-stat-val tabular">7<small>系譜</small></span>
+              <span class="hero-stat-label">事務所・文化エコシステム</span>
+            </div>
+            <div class="hero-stat-item">
+              <span class="hero-stat-val tabular">16<small>語</small></span>
+              <span class="hero-stat-label">推し活・ライブ用語辞典</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-editorial-card" aria-label="ジャンル別クイックジャンプ">
+          <span class="hero-editorial-label">CURATOR'S INDEX · 2026 EDITION</span>
+          <h2>気になるシーンからすぐ探す</h2>
+          <p>
+            昭和・平成のレジェンドから、2025〜2026年注目の新世代グループまで、ワンクリックで名鑑を絞り込めます。
+          </p>
+          <div class="hero-quick-links">
+            <button type="button" class="quick-chip" data-quick-cat="legend">昭和・平成レジェンド</button>
+            <button type="button" class="quick-chip" data-quick-cat="major-girl">ハロプロ・AKB・坂道</button>
+            <button type="button" class="quick-chip" data-quick-cat="live-kawaii">ライブ・KAWAII LAB.</button>
+            <button type="button" class="quick-chip" data-quick-cat="jp-boys">日本ボーイズ</button>
+            <button type="button" class="quick-chip" data-quick-cat="kpop-global">K-POP・グローバル</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 1: History Timeline (1970s – 2026)
+         ==================================================================== -->
+    <section class="section" id="history" aria-labelledby="history-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">SECTION 01 · CHRONOLOGY 1970s–2026</span>
+            <h2 class="section-title" id="history-heading">アイドルグループ50年史</h2>
+            <p class="section-desc">
+              メディアの変化（テレビ歌謡 → 8cm CD → 専用劇場 → YouTube・サブスク → TikTokショート動画）とともに進化してきた7つの時代を辿ります。
+            </p>
+          </div>
+        </div>
+
+        <figure class="history-banner">
+          <picture>
+            <source srcset="./assets/era-archive.webp" type="image/webp" />
+            <img
+              src="./assets/era-archive.jpg"
+              alt="7インチアナログレコード、カセットテープ、CD、現代のペンライトとヘッドホンが並ぶアイドル音楽史の静物アート"
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
+          <figcaption class="history-banner-overlay">
+            <h3>EP盤と親衛隊から、SNS共創と世界スタジアムの時代へ</h3>
+            <p>
+              アイドルグループは単なる音楽ユニットではなく、その時代の若者の憧れ・ファッション・応援コミュニティのかたちを映す鏡として進化し続けてきました。
+            </p>
+          </figcaption>
+        </figure>
+
+        <div class="era-tabs" id="era-tabs" role="tablist" aria-label="アイドルの時代区分"></div>
+        <article class="era-detail-card" id="era-detail-panel" aria-live="polite"></article>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Sponsor Banner 1: HisatorNotebook PR
+         ==================================================================== -->
+    <aside class="sponsor-band" aria-label="スポンサー広告：HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-card">
+          <div class="sponsor-logo-wrap">
+            <picture>
+              <source srcset="./assets/hisator-logo.webp" type="image/webp" />
+              <img
+                src="./assets/hisator-logo.png"
+                alt="HisatorNotebook アプリアイコン"
+                width="72"
+                height="72"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+          </div>
+
+          <div>
+            <span class="sponsor-pr-badge">PR · 広告</span>
+            <h3 class="sponsor-heading">推し活ノートもMV整理も1つに統合 — HisatorNotebook</h3>
+            <p class="sponsor-copy">
+              <strong>HisatorNotebook</strong> は、階層マインドマップ・自由ノート・2次元ギャラリー本棚・広告なしの集中動画プレイヤー・PDF書込・3大AI（ChatGPT / Gemini / Claude）＆3大 AI CLI 連携を一つにまとめた Windows / Android 向けオールインワン・ワークスペース。推しの相関図づくりやライブ遠征スケジュール・セトリ記録、MVプレイリストの集中視聴にも活躍します。
+            </p>
+            <ul class="sponsor-features">
+              <li>マインドマップで系譜・推し相関図を整理</li>
+              <li>広告非表示の集中動画プレイヤー＆ギャラリー</li>
+              <li>4画面分割＆Windows / Android マルチ環境</li>
+            </ul>
+          </div>
+
+          <div class="sponsor-cta-col">
+            <a
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+              class="btn btn-primary"
+              id="ad-mid-hisator-cta"
+            >
+              公式サイトを見る ↗
+            </a>
+            <span class="sponsor-domain-note">hisator-notebook.com</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ====================================================================
+         Section 2: 45-Group Encyclopedia Catalog
+         ==================================================================== -->
+    <section class="section section-alt" id="groups" aria-labelledby="groups-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">SECTION 02 · IDOL GROUP DIRECTORY</span>
+            <h2 class="section-title" id="groups-heading">主要アイドルグループ名鑑（全45組）</h2>
+            <p class="section-desc">
+              グループ名・読み仮名・代表曲・事務所・ファンネームで横断検索できます。各カードの「詳細を見る」から、歴史・代表曲・5軸プロフィール・公式動画検索へアクセス可能です。
+            </p>
+          </div>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="controls-top-row">
+            <div class="search-field">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <label for="group-search-input" class="sr-only">グループ名・曲名・事務所で検索</label>
+              <input
+                type="search"
+                id="group-search-input"
+                class="input-control"
+                placeholder="グループ名・代表曲・事務所・ファンネームで検索（例：乃木坂、KAWAII、BTS）"
+              />
+            </div>
+
+            <div>
+              <label for="gender-filter-select" class="sr-only">編成で絞り込み</label>
+              <select id="gender-filter-select" class="select-control" aria-label="編成で絞り込み">
+                <option value="all">編成：すべて</option>
+                <option value="女性">女性グループ</option>
+                <option value="男性">男性グループ</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="status-filter-select" class="sr-only">活動状況で絞り込み</label>
+              <select id="status-filter-select" class="select-control" aria-label="活動状況で絞り込み">
+                <option value="all">状況：すべて</option>
+                <option value="active">現在活動中のみ</option>
+                <option value="archive">解散・終了・休止</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="sort-filter-select" class="sr-only">並び替え</label>
+              <select id="sort-filter-select" class="select-control" aria-label="並び替え">
+                <option value="debut-desc">並び順：デビュー新しい順</option>
+                <option value="debut-asc">並び順：デビュー古い順</option>
+                <option value="name-asc">並び順：五十音順</option>
+                <option value="viral-desc">並び順：SNS話題性順</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="category-pills" id="category-pills" role="group" aria-label="カテゴリ絞り込み"></div>
+        </div>
+
+        <div class="catalog-meta-bar">
+          <span id="catalog-count-label" class="tabular">45 組を表示中</span>
+          <button type="button" class="btn btn-ghost btn-sm" id="catalog-reset-btn">絞り込みをクリア</button>
+        </div>
+
+        <div class="groups-grid" id="groups-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 3: 7 Major Lineage & Ecosystem Explorer
+         ==================================================================== -->
+    <section class="section" id="lineages" aria-labelledby="lineages-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">SECTION 03 · ECOSYSTEM &amp; LINEAGE MAP</span>
+            <h2 class="section-title" id="lineages-heading">7大系譜・事務所エコシステム図解</h2>
+            <p class="section-desc">
+              アイドル文化は事務所・プロデューサーごとの明確な「思想（DNA）」と育成・ビジネスモデルの連鎖で発展してきました。主要7系譜の構造と派生関係を比較できます。
+            </p>
+          </div>
+        </div>
+
+        <div class="lineage-layout">
+          <div class="lineage-menu" id="lineage-menu" role="tablist" aria-label="7大系譜メニュー"></div>
+          <article class="lineage-panel" id="lineage-panel" aria-live="polite"></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 4: Interactive Idol Lab (Finder / Compare / Glossary)
+         ==================================================================== -->
+    <section class="section section-alt" id="idol-lab" aria-labelledby="lab-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">SECTION 04 · INTERACTIVE IDOL LAB</span>
+            <h2 class="section-title" id="lab-heading">推しグループ診断・2組比較・用語辞典</h2>
+            <p class="section-desc">
+              自分の好みに合うグループを見つける適正診断、気になる2グループの5軸パラメータ比較、そしてライブ現場・SNSで役立つ推し活＆アイドル用語辞典を一つにまとめました。
+            </p>
+          </div>
+        </div>
+
+        <div class="lab-tabs" role="tablist" aria-label="インタラクティブラボ切替">
+          <button type="button" role="tab" class="lab-tab-btn is-active" id="lab-tab-finder" data-lab-tab="finder" aria-selected="true">
+            推しグループ適正診断
+          </button>
+          <button type="button" role="tab" class="lab-tab-btn" id="lab-tab-compare" data-lab-tab="compare" aria-selected="false">
+            2グループ徹底比較
+          </button>
+          <button type="button" role="tab" class="lab-tab-btn" id="lab-tab-glossary" data-lab-tab="glossary" aria-selected="false">
+            推し活・用語辞典（16語）
+          </button>
+        </div>
+
+        <!-- Lab Pane 1: Finder -->
+        <div class="lab-panel" id="lab-pane-finder">
+          <div class="finder-grid">
+            <div>
+              <h3 style="font-size: 1.24rem; margin-bottom: 6px;">4つの質問で相性の良いグループを発見</h3>
+              <p style="font-size: 0.88rem; color: var(--ink-secondary); margin-bottom: 18px;">
+                選択肢を切り替えると、収録45グループの中からおすすめ上位3組をリアルタイム算出します。
+              </p>
+              <div class="finder-q-list" id="finder-questions"></div>
+            </div>
+
+            <div class="finder-results-panel">
+              <span class="era-meta-title">あなたへのおすすめ TOP 3</span>
+              <div class="finder-rec-list" id="finder-results-list" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lab Pane 2: Compare -->
+        <div class="lab-panel" id="lab-pane-compare" hidden>
+          <h3 style="font-size: 1.24rem; margin-bottom: 6px;">2グループ横並び比較シミュレーター</h3>
+          <p style="font-size: 0.88rem; color: var(--ink-secondary); margin-bottom: 18px;">
+            時代や国境を越えて任意の2グループを選び、背景・代表曲・5軸の特性バランスを比較できます。
+          </p>
+
+          <div class="compare-selectors">
+            <div>
+              <label for="compare-select-a" class="modal-fact-label">GROUP A（ローズ）</label>
+              <select id="compare-select-a" class="select-control"></select>
+            </div>
+            <div class="compare-vs">VS</div>
+            <div>
+              <label for="compare-select-b" class="modal-fact-label">GROUP B（コバルト）</label>
+              <select id="compare-select-b" class="select-control"></select>
+            </div>
+          </div>
+
+          <div class="compare-grid" id="compare-cards-grid"></div>
+          <div class="modal-section-label">5軸パラメータ比較（5.0満点）</div>
+          <div class="compare-bars" id="compare-bars-wrap"></div>
+        </div>
+
+        <!-- Lab Pane 3: Glossary -->
+        <div class="lab-panel" id="lab-pane-glossary" hidden>
+          <div class="glossary-head-bar">
+            <div>
+              <h3 style="font-size: 1.24rem; margin-bottom: 4px;">推し活・アイドル用語ミニ辞典</h3>
+              <p style="font-size: 0.86rem; color: var(--ink-secondary); margin: 0;">
+                日本のライブ現場・K-POP・オーディション番組で頻出する16のキーワードを解説。
+              </p>
+            </div>
+            <div style="min-width: 220px;">
+              <label for="glossary-cat-select" class="sr-only">用語カテゴリ絞り込み</label>
+              <select id="glossary-cat-select" class="select-control"></select>
+            </div>
+          </div>
+          <div class="glossary-grid" id="glossary-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 5: Idol Certification Quiz
+         ==================================================================== -->
+    <section class="section" id="quiz" aria-labelledby="quiz-heading">
+      <div class="container">
+        <div class="section-header" style="justify-content: center; text-align: center;">
+          <div>
+            <span class="section-kicker">SECTION 05 · IDOL CERTIFICATION QUIZ</span>
+            <h2 class="section-title" id="quiz-heading">アイドル検定クイズ</h2>
+            <p class="section-desc" style="margin-inline: auto;">
+              昭和の伝説から2025〜2026年の最新トピック・推し活文化まで、全18問のプールから毎回ランダムに10問を出題します。全問終了すると称号を授与します。
+            </p>
+          </div>
+        </div>
+
+        <div class="quiz-box" id="quiz-container"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       Section 6: Visitor Counter & Footer (with HisatorNotebook PR Card)
+       ====================================================================== -->
+  <footer class="site-footer" id="visitor-counter-section">
+    <div class="container">
+      <div class="footer-grid">
+        <section class="counter-panel" aria-labelledby="counter-heading">
+          <div class="counter-panel-head">
+            <h2 class="counter-panel-title" id="counter-heading">来客数カウンター</h2>
+            <span class="vc-status">
+              <span class="vc-dot" id="vc-status-dot" aria-hidden="true"></span>
+              <span id="vc-status-note">集計取得中…</span>
+            </span>
+          </div>
+
+          <div class="counter-metrics">
+            <div class="counter-card">
+              <span class="counter-card-label">累計来客数</span>
+              <span class="counter-card-val tabular" id="footer-visitor-count">---</span>
+            </div>
+            <div class="counter-card">
+              <span class="counter-card-label">本日の来客 (JST)</span>
+              <span class="counter-card-val tabular" id="today-visitor-count">---</span>
+            </div>
+            <div class="counter-card">
+              <span class="counter-card-label">あなたの訪問回数</span>
+              <span class="counter-card-val tabular" id="personal-visit-count">1</span>
+            </div>
+          </div>
+
+          <p class="counter-note">
+            同一ブラウザセッション内の再読み込みによる重複カウントを自動で防止し、日本標準時（JST）で全訪問者の日別・累計来客数を集計しています。
+          </p>
+        </section>
+
+        <aside class="footer-pr-card" aria-label="フッター広告：HisatorNotebook">
+          <div class="footer-pr-head">
+            <picture>
+              <source srcset="./assets/hisator-logo.webp" type="image/webp" />
+              <img
+                src="./assets/hisator-logo.png"
+                alt="HisatorNotebook ロゴ"
+                width="52"
+                height="52"
+                class="footer-pr-icon"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+            <div>
+              <span class="sponsor-pr-badge">PR · 広告</span>
+              <h3 class="footer-pr-title">HisatorNotebook</h3>
+            </div>
+          </div>
+          <p class="footer-pr-desc">
+            マインドマップ・ノート・PDF書込・広告なしの集中動画プレイヤー・3大AI＆3大 AI CLI 連携を1つに統合した Windows / Android 向けオールインワン・ワークスペース。調べものや推し活メモの整理にも最適です。
+          </p>
+          <div>
+            <a
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+              class="btn btn-secondary"
+              id="ad-footer-cta"
+            >
+              hisator-notebook.com を見る ↗
+            </a>
+          </div>
+        </aside>
+      </div>
+
+      <div class="rights-note" id="rights-policy">
+        <strong>著作権・肖像権への配慮について：</strong>
+        本サイト「アイドルグループ完全図鑑（IDOL GROUP ATLAS）」は、国内外のアイドル文化の記録・理解を目的とした非公式アーカイブです。実在メンバーの肖像写真・公式ロゴ・ジャケット画像・歌詞全文および音源の無断転載は一切行わず、オリジナル解説・タイポグラフィ紋章・生成イメージアート、および公式YouTube検索リンクで構成しています。掲載情報（活動状況・デビュー年・主要トピック等）は2026年12月時点の公開資料に基づき細心の注意を払って記載しています。
+      </div>
+
+      <div class="footer-bottom">
+        <p style="margin: 0;">© 2026 アイドルグループ完全図鑑 — IDOL GROUP ATLAS.</p>
+        <div class="footer-links">
+          <a href="#top">トップへ戻る</a>
+          <a href="#history">歴史年表</a>
+          <a href="#groups">グループ名鑑</a>
+          <a href="#lineages">7大系譜</a>
+          <a href="#idol-lab">診断・比較・辞典</a>
+          <a href="#quiz">アイドル検定</a>
+          <a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">HisatorNotebook (PR)</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       Group Detail Modal
+       ====================================================================== -->
+  <div class="modal-backdrop" id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog" id="detail-modal-dialog">
+      <div class="modal-header">
+        <div class="modal-head-group" id="modal-head-content"></div>
+        <button type="button" class="icon-btn" id="modal-close-btn" aria-label="モーダルを閉じる">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body-content"></div>
+    </div>
+  </div>
+
+  <script src="./data.js?v=1"></script>
+  <script src="./counter.js?v=1"></script>
+  <script src="./app.js?v=1"></script>
+</body>
+</html>
