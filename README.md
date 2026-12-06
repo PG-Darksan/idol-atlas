@@ -2,7 +2,7 @@
 
 1970年代の昭和アイドルから2026年現在の最新グローバル・SNS世代まで、国内外の主要アイドルグループ・歴史年表・系譜・推し活文化を体系的にまとめた静的Webアーカイブです。
 
-- **公開URL（GitHub Pages）**: https://pg-darksan.github.io/idol-atlas/
+- **公開URL（GitHub Pages）**: https://idol-atlas.hisator-notebook.com/
 
 ## 主なコンテンツ・機能
 
